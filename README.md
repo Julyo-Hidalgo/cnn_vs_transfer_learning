@@ -18,3 +18,6 @@ Este projeto utiliza o [Pistachio Image Dataset](https://www.kaggle.com/datasets
 **Citações solicitadas pelos autores do banco de dados:**
 1. OZKAN, I. A., KOKLU, M., & SARACOGLU, R. (2021). *Classification of Pistachio Species Using Improved K-NN Classifier*. Progress in Nutrition, 23(2). DOI: [10.23751/pn.v23i2.9686](https://doi.org/10.23751/pn.v23i2.9686)
 2. SINGH, D., TASPINAR, Y. S., KURSUN, R., CINAR, I., KOKLU, M., OZKAN, I. A., & LEE, H.-N. (2022). *Classification and Analysis of Pistachio Species with Pre-Trained Deep Learning Models*. Electronics, 11(7), 981. DOI: [10.3390/electronics11070981](https://doi.org/10.3390/electronics11070981)
+
+### Uso de Inteligência Artificial
+Durante o desenvolvimento deste notebook no Google Colab (novembro de 2026, com integração nativa aos modelos Gemini 3.1 Pro / 3.5 Flash), foram utilizados o autocomplete da plataforma e o chat e os recursos embutidos do Gemini como ferramentas de apoio para estruturação de código, esclarecimento de dúvidas, resolução de erros e refatoração.
