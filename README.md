@@ -10,7 +10,7 @@
 * [Redes Neurais Convolucionais](https://ulisses.ft.unicamp.br/ensino/ia/redes_neurais_convolucionais.html) — Prof. Ulisses Martins Dias
 * [Classificação de Imagens e Transfer Learning](https://ulisses.ft.unicamp.br/ensino/ia/classificacao_imagens_transfer_learning.html) — Prof. Ulisses Martins Dias
 
-## Dataset
+### Dataset
 Este projeto utiliza o [Pistachio Image Dataset](https://www.kaggle.com/datasets/muratkokludataset/pistachio-image-dataset), disponibilizado por Murat Koklu no [repositório oficial](https://www.muratkoklu.com/datasets/) e no Kaggle sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 **Citações solicitadas pelos autores do banco de dados:**
