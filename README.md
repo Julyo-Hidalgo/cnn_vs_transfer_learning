@@ -13,6 +13,6 @@
 ## Dataset
 Este projeto utiliza o [Pistachio Image Dataset](https://www.kaggle.com/datasets/muratkokludataset/pistachio-image-dataset), disponibilizado por Murat Koklu no [repositório oficial](https://www.muratkoklu.com/datasets/) e no Kaggle sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-**Citações solicitadas pelos autores:**
+**Citações solicitadas pelos autores do banco de dados:**
 1. OZKAN, I. A., KOKLU, M., & SARACOGLU, R. (2021). *Classification of Pistachio Species Using Improved K-NN Classifier*. Progress in Nutrition, 23(2). DOI: [10.23751/pn.v23i2.9686](https://doi.org/10.23751/pn.v23i2.9686)
 2. SINGH, D., TASPINAR, Y. S., KURSUN, R., CINAR, I., KOKLU, M., OZKAN, I. A., & LEE, H.-N. (2022). *Classification and Analysis of Pistachio Species with Pre-Trained Deep Learning Models*. Electronics, 11(7), 981. DOI: [10.3390/electronics11070981](https://doi.org/10.3390/electronics11070981)
